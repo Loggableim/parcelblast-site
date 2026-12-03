@@ -44,11 +44,11 @@ nav a:hover, .footer a:hover { color: var(--cyan); }
   background: radial-gradient(ellipse at 86% 60%, #321453 0%, transparent 53%),
     radial-gradient(ellipse at 45% 100%, #073049 0%, transparent 62%), #0b1124;
 }
-.hero__grid { display: grid; grid-template-columns: minmax(0, .87fr) minmax(0, 1.28fr); gap: 2rem; align-items: center; padding-block: clamp(3rem, 7vw, 6.75rem); }
+.hero__grid { display: grid; grid-template-columns: minmax(0, .87fr) minmax(0, 1.28fr); gap: 2rem; align-items: center; padding-block: clamp(3rem, 6vw, 5.5rem); }
 .eyebrow { color: var(--cyan); font-size: .875rem; font-weight: 850; letter-spacing: .1em; text-transform: uppercase; }
 .hero h1 {
   margin-block: .6rem 1.3rem;
-  font-size: clamp(3rem, 5.5vw, 5.6rem);
+  font-size: clamp(2.85rem, 4.55vw, 4.6rem);
   line-height: .96;
   letter-spacing: -.072em;
   text-wrap: initial;
