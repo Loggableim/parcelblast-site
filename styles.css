@@ -66,12 +66,12 @@ nav a:hover, .footer a:hover { color: var(--cyan); }
 }
 .hero h1 em { display: block; color: var(--gold); font-style: normal; }
 .hero__lead { max-width: 39ch; color: var(--muted); font-size: clamp(1.0625rem, 1.75vw, 1.25rem); }
+.hero__actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.65rem; }
 .action {
   display: inline-flex;
   align-items: center;
   gap: .65rem;
   min-height: 3.25rem;
-  margin-top: 1.65rem;
   padding: .65rem 1.45rem;
   border: 1px solid #fff0a0;
   border-radius: .6rem;
@@ -80,8 +80,16 @@ nav a:hover, .footer a:hover { color: var(--cyan); }
   box-shadow: 0 .25rem 0 #b36a12;
   font-weight: 850;
   text-decoration: none;
+  overflow-wrap: anywhere;
 }
 .action:hover { background: #ffe28a; }
+.action--secondary {
+  border-color: #6ea1b6;
+  color: var(--cyan);
+  background: #16283a;
+  box-shadow: none;
+}
+.action--secondary:hover { background: #203d52; }
 .platform-icon {
   display: inline-block;
   flex: 0 0 auto;
@@ -91,6 +99,7 @@ nav a:hover, .footer a:hover { color: var(--cyan); }
   mask: var(--icon) center / contain no-repeat;
 }
 .platform-icon--google-play { --icon: url("media/icons/google-play.svg"); }
+.platform-icon--android { --icon: url("media/icons/android.svg"); }
 .platform-icon--apple { --icon: url("media/icons/apple.svg"); }
 .platform-icon--microsoft { --icon: url("media/icons/microsoft.svg"); }
 .hero__art {
