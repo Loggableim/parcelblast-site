@@ -69,6 +69,7 @@ nav a:hover, .footer a:hover { color: var(--cyan); }
 .action {
   display: inline-flex;
   align-items: center;
+  gap: .65rem;
   min-height: 3.25rem;
   margin-top: 1.65rem;
   padding: .65rem 1.45rem;
@@ -81,6 +82,17 @@ nav a:hover, .footer a:hover { color: var(--cyan); }
   text-decoration: none;
 }
 .action:hover { background: #ffe28a; }
+.platform-icon {
+  display: inline-block;
+  flex: 0 0 auto;
+  width: 1.15rem;
+  height: 1.15rem;
+  background: currentColor;
+  mask: var(--icon) center / contain no-repeat;
+}
+.platform-icon--google-play { --icon: url("media/icons/google-play.svg"); }
+.platform-icon--apple { --icon: url("media/icons/apple.svg"); }
+.platform-icon--microsoft { --icon: url("media/icons/microsoft.svg"); }
 .hero__art {
   overflow: hidden;
   border: 1px solid #8071b8;
@@ -128,9 +140,9 @@ nav a:hover, .footer a:hover { color: var(--cyan); }
 .stores h2 { font-size: clamp(1.75rem, 3vw, 2.5rem); }
 .stores__list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; margin: 1rem 0 0; padding: 0; list-style: none; }
 .stores button {
-  display: grid;
-  justify-items: start;
-  gap: .2rem;
+  display: flex;
+  align-items: center;
+  gap: .75rem;
   width: 100%;
   height: 100%;
   padding: .8rem 1rem;
@@ -142,7 +154,8 @@ nav a:hover, .footer a:hover { color: var(--cyan); }
   text-align: start;
   cursor: default;
 }
-.stores button span { color: #a9b1c2; font-size: .875rem; }
+.stores button .platform-icon { width: 1.4rem; height: 1.4rem; }
+.stores button small { display: block; color: #a9b1c2; font-size: .875rem; }
 .imprint { min-height: 60vh; }
 .imprint h1 { font-size: clamp(2.75rem, 7vw, 5rem); }
 .imprint h2 { margin-block: 1.75rem .75rem; font-size: 1.5rem; }
