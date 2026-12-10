@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.parcelblast.game",
+      "sha256_cert_fingerprints": ["50:45:BA:53:0D:07:DE:B3:1F:E9:45:9B:48:BE:B4:53:AE:BE:D8:A8:E7:2C:3D:74:A3:79:A5:22:9E:49:4D:67"]
+    }
+  }
+]
